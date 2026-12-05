@@ -1,0 +1,425 @@
+{
+  "date": "2026년 12월 5일",
+  "macroIndicators": {
+    "exchangeRate": "1318.1원",
+    "bondYield": "5.02%",
+    "semiconductorIndex": "9,362.5 P",
+    "crudeOil": "$83.07"
+  },
+  "news": {
+    "korean": [
+      {
+        "title": "KB금융, AI·로봇 등 혁신 스타트업 11개사 선정…투자·기술 실증 연계해 사업화 지원",
+        "summary": "KB금융그룹이 AI와 로봇 분야의 혁신 스타트업 11개사를 선정하여 적극적인 투자와 기술 실증을 연계한 사업화 지원에 나섭니다. 미래 성장 동력을 확보하고 상생 금융을 실천하기 위한 행보로 풀이됩니다.",
+        "impact": "KB금융의 미래 신사업 다각화 및 ESG 경영 강화 측면에서 긍정적인 요인으로 작용합니다.",
+        "source": "인공지능신문",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qMnAtcU13RHF3TVBnNWpKd1oxQ3A2elZvMHMxSW1GZVROSGlLM01jMG9UbTdiaFYxN1ZKS2JtZWpUMFpKaTdMX3dKTlBQS0lDMDZyYzZPZ0x3VUFUWWptUGpvYVNzOG8?oc=5"
+      },
+      {
+        "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
+        "summary": "SK하이닉스가 미국 뉴욕주에 추진하던 60조 원 규모의 대형 낸드플래시 공장 건설 계획을 철회한 것으로 전해졌습니다. 글로벌 투자 환경 변화와 전략적 효율성 재조정에 따른 결정으로 분석됩니다.",
+        "impact": "대규모 투자 집행에 대한 불확실성은 해소될 수 있으나, 단기적으로 글로벌 생산 거점 다변화 전략에는 수정이 불가피합니다.",
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmWU54NmV5YURFNTJtNWJqYWJTcnZ4SHB6MFVReHR6VnFpSGhVYl9WLWhFODc3LVZ3bXFVOHBKUkVNSl85ekRmZjltb2Y2aUlUMlQyaWlIOHZwZTTSAWBBVV95cUxPUzZob3hYeGpZakdBUDJtclNscGNvUHRTZjZPRmJ1TkhXbWowc1BfRi1pNjViVDdfNjJSWHc0Nnh2OUk1eTdaazV3bFFUb0NIVXZBRmZsdlotOVc3VC1nREk?oc=5"
+      },
+      {
+        "title": "[속보] 삼성전자 '역대 최대' 승부수...\"모덱서스 인수 임박\"",
+        "summary": "삼성전자가 데이터센터 냉각 업체인 모덱서스 인수를 위한 막바지 협상에 돌입하며 역대 최대 규모의 빅딜을 추진 중입니다. AI 데이터센터 전력 효율화 및 냉각 기술 주도권을 잡기 위한 강력한 승부수로 평가받습니다.",
+        "impact": "삼성전자의 AI 인프라 및 전장·서버 사업 경쟁력이 대폭 강화될 수 있는 핵심 모멘텀입니다.",
+        "source": "이코노미스트",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55dWNBNk82cXdiZ1IyNUJlQ05HZjlFenJlN082VUFQazJTMy05V3JjS0hNdGJSQjRJc1JTOWRvV1c4S0lMcFRkeWJMaGRCQ0NYS1dfbHQwWGw5dVpvQmJrNUpB?oc=5"
+      }
+    ],
+    "global": [
+      {
+        "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+        "summary": "독일의 우주 스타트업 이사르 애로스페이스가 강력한 신형 재사용 발사체 '스펙트럼 슈퍼 헤비' 계획을 전격 발표했습니다. 스페이스X가 주도해온 대형 발사체 시장에 새로운 경쟁 구도가 형성되고 있습니다.",
+        "impact": "우주 테마 ETF(ARKX, UFO) 및 민간 우주항공 섹터 전반의 투자 심리에 활력을 불어넣습니다.",
+        "source": "Space",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc1Y0U0lSbXR2ZkNQX0c2M21jN1VZeFA2ejRHLXJ1UFdIdkpkZHlTdjJHODdfNmxMSnpjRFl6b0x4ZWNEbHllcjRhbGdCOXprVGhTYVJfYTdjX3JFQlYxRkRJSHRpajh2MHpBV0lqOTlBbGJJelBOT2ZJemdadVpnODBRMEVGZkdQS1pEODVhNmhqOTdlUC1rRkVCQUwxNUZPV0tIWkFpTU9LQ0VrQ1pUYUwtUjJLendwaHJyb05TTTFKcG5SLWNBYW0xRzZud2xUTVJhMzVR?oc=5"
+      },
+      {
+        "title": "Spectrum Super Heavy targets the market SpaceX is leaving behind",
+        "summary": "이사르 애로스페이스의 신형 슈퍼 헤비 로켓은 스페이스X가 차세대 대형 미션에 집중하며 상대적으로 비워두는 시장 틈새를 적극 공략할 전망입니다. 상업용 발사 시장의 다극화가 가속화되고 있습니다.",
+        "impact": "우주 산업 밸류체인 다변화로 관련 혁신 기업들의 장기 성장성에 긍정적입니다.",
+        "source": "New Atlas",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VRmJubWhjR2ExVHhsNkM4c2xfUDhJWkdJVFc4SjFXdFFua1o4cS1nOHR3SzlicmdPZ0VaTVB6NzktTTl6WDlNZ0d4YWVMaTF1bFlQanJDZzVhTm9sVWVNbDkwSThRQUl2NjBhVEtMYnJZZGVMMzVZ?oc=5"
+      },
+      {
+        "title": "3 Aerospace Stocks Retail Investors Are Watching For Space And AI Exposure",
+        "summary": "AI와 우주 탐사 기술의 융합이 가속화되면서 개인 투자자들이 주목해야 할 핵심 우주항공 종목들이 조명받고 있습니다. 첨단 기술과의 결합이 기업 가치 재평가의 핵심 열쇠로 부각되는 중입니다.",
+        "impact": "RKLB, ASTS, LUNR 등 혁신 우주 종목들에 대한 글로벌 수급 개선에 기여합니다.",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWR2NHVvNjZkUktqSEJiSEFDRERGX29ITms2LUgzWTB1b1dXZGlUSVRwOG5LcHRwNG1kNGk1cHVLOWxiSUpTc1MtN0JzenFPaXVtcUp6RU96YWo0RFpBd1pLQ0lyM096bFNuWTJFN09aMUZxUkFhOHBFWlJFSXlWaFJ4dDYyS29PWHRMZGlnQ2JPMHRvQzdKczRuVEFBZnBtYnc?oc=5"
+      }
+    ],
+    "macro": [
+      {
+        "title": "미국 증시, 6일부터 야간거래 도입…하루 23시간 거래",
+        "summary": "미국 주식 시장에 야간 거래 시스템이 전면 도입되면서 하루 23시간 동안 거래가 가능해집니다. 글로벌 투자자들의 접근성과 편의성이 대폭 향상될 것으로 기대됩니다.",
+        "impact": "미국 주식(테슬라 등) 및 미국 지수 ETF 투자자들의 유연한 리스크 관리와 즉각적인 대응이 가능해집니다.",
+        "source": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SjJUcnRFb0Z1RzAwQnJkbUF4bFZuZ0xEVVFmX2ZoVmcwLUdENXJRZ1hEdloyQWc5Q0lGdzFlS0M2aE9BTFctejlaSjZ2enZSSUdNOU54SkZYX1VDa3doOGtickVvbWM?oc=5"
+      },
+      {
+        "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+        "summary": "AI 섹터 전반에 걸친 대형 악재와 차익실현 매물 출회로 인해 뉴욕증시 주요 지수가 일제히 하락했습니다. 특히 나스닥 지수가 2% 이상 급락하며 기술주 중심의 변동성이 확대되었습니다.",
+        "impact": "SOXL, QLD 등 레버리지 상품 및 국내 반도체 섹터의 단기 투자 심리에 냉각 효과를 줄 수 있습니다.",
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYQ24wZl9qZkFCNjVWSkZhMzFxbE9UQkpaQll0MDV6cmtGWS1JcTNNNDgxVWUwVjRuRUNjWGFJRnpaaThJVlFXSFg4T19veUxzUS11TVNVQkdYWVnSAWBBVV95cUxPRVRWeDAzdE5JVml2WExTVU8yNkNNWi10eGFraGE1aWtVYjlSZzd0MTJtRjZ1cUlZbHpsSWx2ckdRYjhYcXVzQUxVME1QeWhUbldZWWZqMDRWazVQTURaY0M?oc=5"
+      },
+      {
+        "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야‥사고방식 잘못돼\"",
+        "summary": "트럼프 당선인이 연방준비제도의 금리 결정을 앞두고 기준금리를 대폭 낮춰야 한다며 연준의 통화정책 기조를 강하게 비판했습니다. 향후 통화 정책 방향을 둘러싼 정치적·경제적 압박이 고조되고 있습니다.",
+        "impact": "글로벌 환율 및 채권 금리 변동성에 직접적인 영향을 주며, 매크로 자산 배분 전략 수정이 필요합니다.",
+        "source": "MBC 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kQjFEb2JqbE5HUmdGbDYzSUZDaXZnMlhROG9mY2hJOXdTOHVEc21RT3AzdzlSaUZXdktIVFJPM1diRUdzYXA4WWhiTmpWWVdsdkx6WFFyRnk4OWhTbGozY1BLdGN0bm9rYjBkTVliRVd2SnRT0gF0QVVfeXFMTjhieUZieDRmVFE1Wl9FV2NBelVxM3FQRUROaFRJbHBZTUxDMVQ2NHJrSG53MWFBLTd4UTJoeXBmR1B4NnlOZS1XcHJUVUdoVEk5S1NCbXJpVFJYaVRycmxDQVlOcmFFZkF6MW9RY2dFMTI3ODc?oc=5"
+      }
+    ]
+  },
+  "stocks": [
+    {
+      "name": "삼성전자 (005930)",
+      "type": "개별 종목",
+      "reason": "역대급 모덱서스 인수 추진 및 AI 서버 냉각 솔루션 확장 기대감으로 반등 모멘텀 확보",
+      "price": "188,800원",
+      "per": "18.5배",
+      "perComment": "업종 평균 대비 적정 수준의 밸류에이션",
+      "pbr": "1.65배",
+      "pbrComment": "자산 가치 대비 안정적인 우상향 국면",
+      "dividendYield": "1.8%",
+      "dividendComment": "안정적인 배당 성향 유지 중",
+      "valuationState": "대형 빅딜 추진과 함께 밸류에이션 매력이 부각되는 구간",
+      "high52": "374,500원",
+      "low52": "102,700원",
+      "targetPrice": "220,000원",
+      "supply": {
+        "foreigner": "순매수 우위",
+        "institution": "매수 우위",
+        "individual": "차익실현 매물 출회",
+        "program": "유입 증가",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "SK하이닉스 (000660)",
+      "type": "개별 종목",
+      "reason": "미국 낸드 공장 투자 계획 철회 보도 속 효율성 중심의 투자 전략 재조정 진행 중",
+      "price": "1,253,000원",
+      "per": "12.4배",
+      "perComment": "HBM 독점력 대비 저평가 매력 상존",
+      "pbr": "2.10배",
+      "pbrComment": "수익성 개선을 반영한 적정 PBR",
+      "dividendYield": "1.1%",
+      "dividendComment": "성장 투자 위주 주주환원",
+      "valuationState": "글로벌 투자 전략 수정에 따른 변동성 장세",
+      "high52": "2,987,000원",
+      "low52": "525,000원",
+      "targetPrice": "1,450,000원",
+      "supply": {
+        "foreigner": "관망세",
+        "institution": "소폭 매도",
+        "individual": "저가 매수 유입",
+        "program": "중립",
+        "total": "중립"
+      }
+    },
+    {
+      "name": "HL만도 (204320)",
+      "type": "개별 종목",
+      "reason": "자율주행 및 EV 부품 경쟁력을 바탕으로 한 견조한 실적 펀더멘털 유지",
+      "price": "37,000원",
+      "per": "11.2배",
+      "perComment": "자동차 부품 섹터 평균 대비 저평가",
+      "pbr": "0.95배",
+      "pbrComment": "자산 가치 대비 매력적인 저PBR 구간",
+      "dividendYield": "2.4%",
+      "dividendComment": "배당 매력 보유",
+      "valuationState": "펀더멘털 대비 저평가 매력이 돋보이는 상태",
+      "high52": "79,100원",
+      "low52": "29,750원",
+      "targetPrice": "45,000원",
+      "supply": {
+        "foreigner": "순매수",
+        "institution": "순매수",
+        "individual": "매도 우위",
+        "program": "유입",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "KB금융 (105560)",
+      "type": "개별 종목",
+      "reason": "AI·스타트업 협력 등 혁신 금융 가속화와 탁월한 주주환원 정책 지속",
+      "price": "149,300원",
+      "per": "7.8배",
+      "perComment": "은행주 평균 수준의 매력적인 PER",
+      "pbr": "0.62배",
+      "pbrComment": "대표적인 저PBR 가치주 매력",
+      "dividendYield": "4.8%",
+      "dividendComment": "매우 매력적인 고배당 매력",
+      "valuationState": "견조한 실적과 주주환원으로 안정적인 가치 유지",
+      "high52": "194,500원",
+      "low52": "121,400원",
+      "targetPrice": "175,000원",
+      "supply": {
+        "foreigner": "순매수",
+        "institution": "순매수",
+        "individual": "매도",
+        "program": "유입",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "HD현대일렉트릭 (443250)",
+      "type": "개별 종목",
+      "reason": "글로벌 전력 인프라 및 변압기 수요 호조로 고성장세 지속",
+      "price": "10,220원",
+      "per": "24.5배",
+      "perComment": "성장성을 반영한 프리미엄 영역",
+      "pbr": "3.80배",
+      "pbrComment": "높은 밸류에이션이나 실적으로 정당화 중",
+      "dividendYield": "0.9%",
+      "dividendComment": "성장 위주 재투자",
+      "valuationState": "실적 성장세에 힘입은 강한 모멘텀 유지",
+      "high52": "12,250원",
+      "low52": "4,615원",
+      "targetPrice": "12,000원",
+      "supply": {
+        "foreigner": "매수 우위",
+        "institution": "순매수",
+        "individual": "관망",
+        "program": "순유입",
+        "total": "매수 우위"
+      }
+    }
+  ],
+  "usStocks": [
+    {
+      "name": "Tesla, Inc. (TSLA)",
+      "type": "미국 주식",
+      "reason": "자율주행 및 로보택시 고도화 기대감 속 연말 주가 변동성 확대",
+      "price": "$410.65",
+      "per": "85.4배",
+      "perComment": "혁신 기술 기업에 걸맞은 높은 프리미엄",
+      "pbr": "14.2배",
+      "pbrComment": "성장 가치 반영된 수준",
+      "dividendYield": "N/A",
+      "dividendComment": "무배당 성장주",
+      "valuationState": "시장 기대감과 모멘텀이 공존하는 고평가 성장 국면",
+      "high52": "$498.83",
+      "low52": "$297.38",
+      "targetPrice": "$470.00",
+      "supply": {
+        "foreigner": "기관 매수세 유입",
+        "institution": "매수 우위",
+        "individual": "활발한 거래",
+        "program": "알고리즘 매수",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "Rocket Lab USA (RKLB)",
+      "type": "미국 주식",
+      "reason": "발사체 시장 확장 및 뉴 스페이스 시대의 핵심 수혜주로 부각",
+      "price": "$55.93",
+      "per": "N/A",
+      "perComment": "적자 기업이나 고성장 반영",
+      "pbr": "6.8배",
+      "pbrComment": "우주 섹터 기대감 반영",
+      "dividendYield": "N/A",
+      "dividendComment": "무배당 성장주",
+      "valuationState": "우주 산업 개화와 함께 가파른 성장 기대",
+      "high52": "$151.00",
+      "low52": "$42.12",
+      "targetPrice": "$75.00",
+      "supply": {
+        "foreigner": "성장펀드 매수",
+        "institution": "매수 우위",
+        "individual": "관심 집중",
+        "program": "변동성 매매",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "AST SpaceMobile (ASTS)",
+      "type": "미국 주식",
+      "reason": "위성 기반 셀룰러 브로드밴드 상용화 가시화",
+      "price": "$27.94",
+      "per": "N/A",
+      "perComment": "실적 대비 미래 가치 선반영",
+      "pbr": "11.5배",
+      "pbrComment": "높은 기술 프리미엄",
+      "dividendYield": "N/A",
+      "dividendComment": "무배당",
+      "valuationState": "미래 통신 인프라 혁신에 대한 기대감 반영 중",
+      "high52": "$133.86",
+      "low52": "$22.50",
+      "targetPrice": "$45.00",
+      "supply": {
+        "foreigner": "기관 유입",
+        "institution": "중립",
+        "individual": "개인 매수세",
+        "program": "변동성 대응",
+        "total": "중립"
+      }
+    },
+    {
+      "name": "Intuitive Machines (LUNR)",
+      "type": "미국 주식",
+      "reason": "달 탐사 및 민간 우주정거장 관련 계약 수주 모멘텀",
+      "price": "$10.47",
+      "per": "N/A",
+      "perComment": "초기 성장 단계",
+      "pbr": "4.2배",
+      "pbrComment": "적정 수준의 자산 가치",
+      "dividendYield": "N/A",
+      "dividendComment": "무배당",
+      "valuationState": "달 탐사 프로젝트 진척에 따른 변동성 구간",
+      "high52": "$46.75",
+      "low52": "$8.01",
+      "targetPrice": "$18.00",
+      "supply": {
+        "foreigner": "중립",
+        "institution": "소폭 매수",
+        "individual": "단기 매매",
+        "program": "중립",
+        "total": "중립"
+      }
+    },
+    {
+      "name": "ARK Space Exploration ETF (ARKX)",
+      "type": "미국 상장 ETF",
+      "reason": "글로벌 우주 탐사 및 혁신 항공 테마 분산 투자 수단",
+      "price": "$27.75",
+      "per": "N/A",
+      "perComment": "ETF 상품으로 해당 없음",
+      "pbr": "N/A",
+      "pbrComment": "해당 없음",
+      "dividendYield": "0.5%",
+      "dividendComment": "낮은 분배율",
+      "valuationState": "우주 섹터 전반의 장기 성장 잠재력을 담는 합리적 수준",
+      "high52": "$37.89",
+      "low52": "$24.48",
+      "targetPrice": "$34.00",
+      "supply": {
+        "foreigner": "분할 매수",
+        "institution": "안정적 보유",
+        "individual": "적립식 매수",
+        "program": "지수 연동",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "Procure Space ETF (UFO)",
+      "type": "미국 상장 ETF",
+      "reason": "순수 우주 경제 생태계 기업들에 집중 투자하는 대표 ETF",
+      "price": "$39.65",
+      "per": "N/A",
+      "perComment": "ETF 상품",
+      "pbr": "N/A",
+      "pbrComment": "ETF 상품",
+      "dividendYield": "0.8%",
+      "dividendComment": "보통 수준",
+      "valuationState": "우주 상업화 진전에 발맞춘 적정 밸류에이션",
+      "high52": "$68.21",
+      "low52": "$35.04",
+      "targetPrice": "$48.00",
+      "supply": {
+        "foreigner": "기관 유입",
+        "institution": "매수 우위",
+        "individual": "관심 유지",
+        "program": "지수 추종",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "Global X Uranium ETF (URA)",
+      "type": "미국 상장 ETF",
+      "reason": "원자력 및 우라늄 수요 급증에 따른 친환경 에너지 섹터 수혜",
+      "price": "$30.13",
+      "per": "18.5배",
+      "perComment": "원자력 생태계 평균 PER",
+      "pbr": "2.4배",
+      "pbrComment": "자산 가치 반영",
+      "dividendYield": "2.1%",
+      "dividendComment": "적정 분배율",
+      "valuationState": "클린 에너지 및 원자력 르네상스의 수혜를 받는 구간",
+      "high52": "$62.28",
+      "low52": "$25.97",
+      "targetPrice": "$38.00",
+      "supply": {
+        "foreigner": "매수 우위",
+        "institution": "순매수",
+        "individual": "유입 증가",
+        "program": "유입",
+        "total": "매수 우위"
+      }
+    },
+    {
+      "name": "WTI 원유 선물 (CL=F)",
+      "type": "미국 주식",
+      "reason": "글로벌 원유 재고 변동 및 지정학적 리스크에 따른 가격 등락",
+      "price": "$83.07",
+      "per": "N/A",
+      "perComment": "원자재 상품",
+      "pbr": "N/A",
+      "pbrComment": "원자재 상품",
+      "dividendYield": "N/A",
+      "dividendComment": "해당 없음",
+      "valuationState": "수급 균형에 따라 박스권 등락을 보이는 상태",
+      "high52": "$119.48",
+      "low52": "$54.98",
+      "targetPrice": "$90.00",
+      "supply": {
+        "foreigner": "혼조세",
+        "institution": "헤지 물량 유입",
+        "individual": "단기 트레이딩",
+        "program": "알고리즘 매매",
+        "total": "중립"
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "date": "12월 10일",
+      "event": "미국 11월 소비자물가지수(CPI) 발표",
+      "importance": "HIGH",
+      "term": "CPI (소비자물가지수)",
+      "termDefinition": "우리가 일상에서 사 먹는 밥, 옷, 기름값 등 장바구니 물가가 지난달보다 얼마나 올랐는지 알려주는 마법의 성적표예요!",
+      "impact": "인플레이션 압력이 예상보다 높게 나오면 금리 인하 기대가 약해지며 기술주 중심의 조정을 유발할 수 있으므로, 방어주 비중을 일부 늘려 포트폴리오의 변동성을 낮추는 전략이 필요합니다."
+    },
+    {
+      "date": "12월 13일",
+      "event": "미국 11월 생산자물가지수(PPI) 발표",
+      "importance": "MEDIUM",
+      "term": "PPI (생산자물가지수)",
+      "termDefinition": "공장이나 기업들이 물건을 만들 때 쓰는 원재료나 중간재 가격이 어떻게 변했는지 미리 보여주는 도매 물가 미리보기예요!",
+      "impact": "소비자 물가에 선행하는 도매 물가 흐름을 파악하여 향후 연준의 통화정책 스탠스를 미리 가늠하고, 반도체 및 성장주 매수 타이밍을 조율하는 기준으로 활용해야 합니다."
+    },
+    {
+      "date": "12월 17일",
+      "event": "FOMC 정례회의 및 기준금리 결정",
+      "importance": "HIGH",
+      "term": "금리동결",
+      "termDefinition": "중앙은행이 경기를 안정시키기 위해 지금의 이자율을 올리지도 내리지도 않고 그대로 꽁꽁 묶어두는 것이에요!",
+      "impact": "글로벌 증시의 방향성을 결정하는 연말 최대 분수령입니다. 파월 의장의 발언에 따라 환율과 채권 금리가 크게 흔들릴 수 있으므로 현금 비중을 20% 이상 확보해 급락 시 저가 매수 기회로 삼으세요."
+    },
+    {
+      "date": "12월 20일",
+      "event": "미국 11월 개인소비지출(PCE) 물가지수 발표",
+      "importance": "HIGH",
+      "term": "PCE 물가지수",
+      "termDefinition": "연준(미국 중앙은행)이 물가 잡았나 안 잡았나 평가할 때 가장 중요하게 콕 집어 보는 최애 물가 지표예요!",
+      "impact": "연준이 선호하는 물가 지표인 만큼 결과에 따라 산타 랠리 여부가 판가름 납니다. 우량 기술주와 성장주(테슬라 등)의 추세적 상승에 베팅하는 핵심 지표로 삼아야 합니다."
+    },
+    {
+      "date": "12월 24일",
+      "event": "크리스마스 이브 미국 증시 조기 폐장",
+      "importance": "LOW",
+      "term": "실적발표(Earnings)",
+      "termDefinition": "기업들이 '나 이번 분기에 장사 얼마나 잘했게요?' 하고 온 세상에 성적표를 당당하게 공개하는 날이에요!",
+      "impact": "거래량이 줄어들고 변동성이 낮아지는 시기이므로 무리한 레버리지 투자보다는 포트폴리오를 점검하고 내년 유망 섹터(우주항공, AI 인프라)를 차분히 리서치하는 기간으로 활용하세요."
+    }
+  ]
+}
